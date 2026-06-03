@@ -282,7 +282,7 @@ export default function ReactorSimulator() {
       <header className="reactor-header">
         <div className="header-left">
           <span className="reactor-logo">☢</span>
-          <span className="reactor-title">PLANTA NUCLEAR — CONTROL DE TEMPERATURA</span>
+          <span className="reactor-title">NUCLEAR DRIVE — CONTROL DE TEMPERATURA</span>
         </div>
         <div className="header-right">
           <span className="sys-time">{timeStr}</span>
